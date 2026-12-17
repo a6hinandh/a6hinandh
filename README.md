@@ -1,8 +1,5 @@
 <a href="https://a6hinandh.onrender.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Abhinandh: I build products end to end" src="assets/banner-light.svg" width="100%">
-  </picture>
+  <img alt="a6hinandh: I build products end to end" src="assets/banner.svg" width="100%">
 </a>
 
 Hi! I work across the whole product, from the database to the last pixel, and lately a lot of applied AI in between. B.Tech CSE (AI & Data Science) at IIIT Kottayam, and a software development intern at Petaera Technologies, working on PetaLog and PracMind.
