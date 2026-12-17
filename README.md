@@ -1,6 +1,11 @@
-### Hi, I'm Abhinandh
+<a href="https://a6hinandh.onrender.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="Abhinandh: I build products end to end" src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-I build products end to end, from the database to the last pixel, and lately a lot of applied AI in between. B.Tech CSE (AI & Data Science) at IIIT Kottayam, and a software development intern at Petaera Technologies, working on PetaLog and PracMind.
+Hi! I work across the whole product, from the database to the last pixel, and lately a lot of applied AI in between. B.Tech CSE (AI & Data Science) at IIIT Kottayam, and a software development intern at Petaera Technologies, working on PetaLog and PracMind.
 
 Engineering started making sense when I began building. Most of what I know came from closing the gap between what worked in theory and what worked in practice.
 
